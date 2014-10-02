@@ -4,8 +4,9 @@ This is a collection of modules for project management started by [Eficent](http
 
 
 This module adds the possibility to create and link sales orders to a project.
-- There's a link from the project form to the related sales orders in a separate view.
+- The number of sales orders associated with a project is shown on the project.
 - In the sales views it is possible to filter by project and project manager, and the project and project manager is displayed in the list and form views.
+- Invoices created from the sales orders have the project linked via the analytics.
 
 ## project_cost_commit_sale - Project Cost Management - Sales Commitments
 
