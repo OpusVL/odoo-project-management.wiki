@@ -1,5 +1,7 @@
 This is a collection of modules for project management started by [Eficent](http://www.eficent.com) and in the process of being ported to Odoo 8.0.
 
+The target branch for Odoo 8 modules is '8.0'.  The modules that aren't yet ported or tested as installing cleanly on 8.0 are in the ```__unported__``` directory.
+
 ## project_sale - Project Integration Management - Sales Orders
 
 
